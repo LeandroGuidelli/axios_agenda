@@ -1,0 +1,28 @@
+{
+  "compromissos": [
+    {
+      "id": "1c2d",
+      "titulo": "Reunião com cliente",
+      "anotacoes": "Levar contrato impresso",
+      "data": "2025-09-15",
+      "hora": "14:00",
+      "status": "pendente"
+    },
+    {
+      "id": "5cc7",
+      "titulo": "Assistir jogo do Corinthians",
+      "anotacoes": "Vai Corinthians",
+      "data": "2025-09-21",
+      "hora": "17:30",
+      "status": "pendente"
+    },
+    {
+      "id": "d7f8",
+      "titulo": "Academia",
+      "anotacoes": "Ir para a academia de manhã",
+      "data": "2025-09-20",
+      "hora": "08:30",
+      "status": "pendente"
+    }
+  ]
+}
